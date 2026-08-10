@@ -31,6 +31,8 @@ Definitions for ISSUE_INDEX.csv.
 | exhaustive_closure_state | Closure/keep state from the evidence-conservative exhaustive pass. |
 | exhaustive_authority | Additional manually reviewed authority used in the exhaustive pass, if any. |
 | exhaustive_basis | Basis for the exhaustive-pass decision. |
+| solution_status | Pointer to the evidence-backed solution layer: RESOLVED_UPSTREAM, RESOLUTION_READY, or FIX_CANDIDATE_NEEDS_VERIFICATION; blank when no defensible solution is established. |
+| solution_reference | Primary fix/resolution reference from SOLUTION_INDEX.csv, such as a merged PR or reporter confirmation; blank when unavailable. |
 | ninety_pct_outcome | Outcome under the optional aggressive cleanup model. This is secondary to the index. |
 | counts_toward_90pct_close | YES/NO flag for the optional cleanup model, not a statement of technical duplicate/fix certainty. |
 | proposed_state_reason | Suggested GitHub close reason under the applicable closure model. |

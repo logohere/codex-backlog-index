@@ -20,6 +20,10 @@ Duplicate closure requires explicit evidence authority from the underlying audit
 
 Created/updated timestamps, comment counts, reactions, labels, and days-since-update are included to make sorting/prioritization easier. Activity or age alone is not closure authority.
 
+## Solution evidence
+
+SOLUTION_INDEX.csv contains only issues with concrete resolution/fix evidence or an explicit current-verification gate. It separates verified/likely root cause, fix status/reference, evidence summary, verification requirement, and next technical action. The absence of a solution row means the audit did not establish a defensible solution.
+
 ## Optional cleanup model
 
 Administrative consolidation uses not_planned only as a policy-gated repository-hygiene proposal and must not be represented as duplicate/fixed without independent evidence.

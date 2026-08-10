@@ -11,19 +11,22 @@ The index covers **31 technical domains, 161 surface cohorts, and 1,081 taxonomy
 1. **ISSUE_INDEX.csv** — one row for every frozen issue, including activity/date fields, classification, grouping, evidence depth, and suggested workflow.
 2. **TAXONOMY_INDEX.csv** — grouped backlog view for choosing a technical work area.
 3. **TRACKER_INDEX.csv** — representative/evidence-rich issues for engineering, product, and docs groups.
-4. **PILOT_GROUPS.md** — five concrete groups for a quick maintainer spot-check.
-5. **DATA_DICTIONARY.md** — definitions for every master-index column.
-6. **SNAPSHOT.json** and **PROVENANCE.md** — exact collection boundary and source provenance.
-7. **EVIDENCE_INDEX.csv** and **evidence/** — 14 deep technical evidence packets.
-8. **RETAINED_OPEN_SET.csv** and **CONSOLIDATION_QUEUE.csv** — optional cleanup-model views; secondary to the index.
-9. **METHODOLOGY.md** — interpretation and safety boundaries.
-10. **CHECKSUMS.sha256** — integrity hashes for the published bundle.
+4. **SOLUTION_INDEX.csv** — 11 issues with concrete resolution/fix evidence or an explicit fix-verification gate.
+5. **PILOT_GROUPS.md** — five concrete groups for a quick maintainer spot-check.
+6. **DATA_DICTIONARY.md** — definitions for every master-index column.
+7. **SNAPSHOT.json** and **PROVENANCE.md** — exact collection boundary and source provenance.
+8. **EVIDENCE_INDEX.csv** and **evidence/** — 14 deep technical evidence packets.
+9. **RETAINED_OPEN_SET.csv** and **CONSOLIDATION_QUEUE.csv** — optional cleanup-model views; secondary to the index.
+10. **METHODOLOGY.md** — interpretation and safety boundaries.
+11. **CHECKSUMS.sha256** — integrity hashes for the published bundle.
 
 ## What the index gives a maintainer
 
 For an individual issue, ISSUE_INDEX.csv provides the upstream issue URL/title, created/updated timestamps, days since update, comment/reaction counts, labels, technical domain, surface cohort, symptom class, taxonomy, family placement, mapping confidence/basis, review/evidence depth, audit disposition, duplicate authority where proven, deep-evidence references, recommended workflow, and optional cleanup recommendation.
 
 For a work area, TAXONOMY_INDEX.csv shows the grouped backlog so a maintainer can start from related reports instead of searching the issue tracker from scratch.
+
+SOLUTION_INDEX.csv is intentionally small: it contains only 11 issues where the audit captured resolution/fix evidence or a concrete verification gate. Blank solution fields in ISSUE_INDEX.csv mean no defensible solution was established, not that no solution exists.
 
 ## Review depth
 

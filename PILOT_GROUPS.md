@@ -8,53 +8,56 @@ No bulk closure is required for the pilot. The requested maintainer action is si
 
 - Indexed reports: **416**
 - Representative issue: [#17540](https://github.com/openai/codex/issues/17540) — Windows app: older local threads disappear from sidebar and sidebar search after restart while still present on disk
+- Curated/deep/manual evidence rows: **2**
 - Needs-information/current-repro rows: **77**
 - Evidence-backed close/already-closed rows: **1**
-- Protected rows: **2**
+- Protected/verification rows: **2**
 
-Pilot ask: spot-check the grouping and representative issue, then use `ISSUE_INDEX.csv` to review the group instead of rediscovering related reports one by one.
+Pilot ask: spot-check the grouping and representative issue, then use ISSUE_INDEX.csv to review the group instead of rediscovering related reports one by one.
 
 ## PERFORMANCE_CRASH/app/PERFORMANCE
 
 - Indexed reports: **209**
 - Representative issue: [#25715](https://github.com/openai/codex/issues/25715) — Codex App is Unusable Slow with WSL as Agent environment
+- Curated/deep/manual evidence rows: **1**
 - Needs-information/current-repro rows: **29**
 - Evidence-backed close/already-closed rows: **0**
-- Protected rows: **0**
+- Protected/verification rows: **1**
 
-Pilot ask: spot-check whether these reports belong in one performance work area and whether the representative is useful for navigating the group.
+Pilot ask: spot-check the grouping and representative issue, then use ISSUE_INDEX.csv to review the group instead of rediscovering related reports one by one.
 
 ## COMPUTER_USE_BROWSER/app/STATE_OR_PERSISTENCE
 
 - Indexed reports: **205**
 - Representative issue: [#37509](https://github.com/openai/codex/issues/37509) — [Windows] Computer Use screenshots fail with 0x80070424 under CodexSandboxOffline; launch_app times out
+- Curated/deep/manual evidence rows: **1**
 - Needs-information/current-repro rows: **26**
 - Evidence-backed close/already-closed rows: **1**
-- Protected rows: **0**
+- Protected/verification rows: **0**
 
-Pilot ask: verify the surface/symptom grouping, then use the index to separate current actionable reports from evidence-poor reports.
+Pilot ask: spot-check the grouping and representative issue, then use ISSUE_INDEX.csv to review the group instead of rediscovering related reports one by one.
 
 ## SANDBOX_EXECUTION/app/PROCESS_LAUNCH_PATH_FAILURE
 
 - Indexed reports: **152**
-- Representative issue: [#25436](https://github.com/openai/codex/issues/25436) — Windows: local runner cannot start, CreateProcessAsUserW failed: 5
-- Curated/deep evidence rows present in the group
+- Representative issue: [#26896](https://github.com/openai/codex/issues/26896) — Windows sandbox: CreateProcessAsUserW failed: 5 - unfixable on Windows 11 Enterprise (Dell)
+- Curated/deep/manual evidence rows: **21**
 - Needs-information/current-repro rows: **1**
 - Evidence-backed close/already-closed rows: **2**
-- Protected rows: **6**
+- Protected/verification rows: **9**
 
-Pilot ask: this group is useful for testing whether the index preserves distinct roots even when the visible Windows process-launch error is similar.
+Pilot ask: spot-check the grouping and representative issue, then use ISSUE_INDEX.csv to review the group instead of rediscovering related reports one by one.
 
 ## CONNECTIVITY_TRANSPORT/app/TRANSPORT_STREAM_FAILURE
 
 - Indexed reports: **80**
-- Representative issue: [#21362](https://github.com/openai/codex/issues/21362) — stream disconnected before completion: Transport error: network error: error decoding response body
-- Curated/deep evidence rows present in the group
+- Representative issue: [#32297](https://github.com/openai/codex/issues/32297) — Built-in image generation repeatedly fails with network error after July 9 desktop update
+- Curated/deep/manual evidence rows: **12**
 - Needs-information/current-repro rows: **11**
 - Evidence-backed close/already-closed rows: **6**
-- Protected rows: **4**
+- Protected/verification rows: **5**
 
-Pilot ask: this group demonstrates why shared error text is useful for discovery but is not automatically duplicate authority.
+Pilot ask: spot-check the grouping and representative issue, then use ISSUE_INDEX.csv to review the group instead of rediscovering related reports one by one.
 
 ## What success looks like
 
